@@ -1,1 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
+
+// @use "bootstrap/scss/bootstrap";
+
+/* Uncomment for Bootswatch Themes, replace vanilla Bootstrap import
+    Might have to comment out Bootstrap theme variables, like on the 
+    html tag of index.html and navbar background
+ */
+@use "bootswatch/dist/lux/bootstrap.min.css";
+
+// @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap');
+
+// body {
+//     font-family: "Noto Sans", sans-serif;
+// }
+
+// h1,
+// h2,
+// h3,
+// h4,
+// h5,
+// h6,
+// .h1,
+// .h2,
+// .h3,
+// .h4,
+// .h5,
+// .h6 {
+//     font-family: "Oxanium", sans-serif;
+// }
